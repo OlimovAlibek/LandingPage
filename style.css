@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif
+}
+
+body {
+    background-color: white;
+}
+
+.container {
+    max-width: 1440px;
+    width: 100%;
+    padding: 0 32px;
+    margin: 0 auto;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+ul {
+    display: flex;
+    gap: 32px;
+}
+
+.navbar_items {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.navbar_item1 {
+    display: flex;
+    gap: 8px;
+}
+
+a:hover {
+    color: #FA002C;
+}
+
+.showcase {
+    margin: 100px 0;
+}
+
+.showcase_items {
+    display: flex;
+    /* align-items: center; */
+}
+
+.showcase_left {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.showcase_left h1 {
+    font-size: 52px;
+    font-weight: 900;
+    line-height: 62px;
+}
+
+.showcase_left p {
+    font-size: 20px;
+}
+
+.showcase_btn {
+    width: 312px;
+    height: 64px;
+    color: white;
+    background-color: #F50E30;
+    border-radius: 8px;
+    font-weight: 700px;
+    font-size: 24px;
+    border: none;
+    transition: 0.2s;
+}
+
+.showcase_btn:hover {
+    background-color: #F4F6F8;
+    color: black;
+}
+
+.help {
+    background-color: rgb(208, 205, 205);
+    padding: 100px 0;
+}
+
+.help button {
+    width: 235px;
+    height: 56px;
+}
+
+.help_title {
+    /* display: flex;
+    flex-direction: column;
+    gap: 30px; */
+    text-align: center;
+    max-width: 1024px;
+    margin: 0 auto;
+}
+
+.help_title h2 {
+    font-size: 44px;
+    font-weight: 800;
+    line-height: 54px;
+    margin-top: 30px;
+    
+}
+
+.help_title p {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 32px;
+    margin: 30px 0;
+}
+
+.help_cards {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.help_card {
+    background-color: white;
+    padding: 30px 100px 100px 30px;
+    border-radius: 16px;
+    position: relative;
+    /* max-width: 302px; */
+}
+
+.help_card h3 {
+    font-size: 36px;
+    line-height: 44px;
+    font-weight: 700px;
+}
+
+.help_card p {
+    font-size: 16px;
+    line-height: 28px;
+    font-weight: 400px;
+    color: rgb(36, 35, 35);
+}
+
+.help_card img {
+    position: absolute;
+    left: 300px;
+    bottom: 40px;
+}
+
+
+
+
+
+
+
+
+
